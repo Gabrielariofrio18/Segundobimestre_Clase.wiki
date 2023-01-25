@@ -6,3 +6,4 @@ El sistema operativo es el softwareque coordina y dirige todos los servicios y a
 
 ![](https://www.areatecnologia.com/informatica/imagenes/tipos-sistemas-operativos.jpg)
 
+**Para mas informacion ingrese el siguiente enlace:** https://github.com/Gabrielariofrio18/Segundobimestre_Clase/wiki/Home2
